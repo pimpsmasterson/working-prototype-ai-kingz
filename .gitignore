@@ -16,3 +16,14 @@ data/dropbox_links.txt
 # Local binaries (e.g. cloudflared)
 scripts/bin/
 
+
+# added by Jinn 2 secret guard
+*.env
+.env.*
+auth.json
+webhook.txt
+*.secret
+secrets*
+*token*.json
+*.pem
+*.key
